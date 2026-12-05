@@ -311,41 +311,50 @@ a.br-more{text-underline-offset:3px}
 }
 @media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto} *{transition:none !important} }
 
-/* ---------- opening summary: all cycles, this cycle, then Google ---------- */
-.hero{padding-bottom:84px}
+/* ---------- opening summary on a peach ground: this cycle, since June, Google, providers ---------- */
+.hero{background:radial-gradient(900px 480px at 88% -10%,#fbcba6,transparent 70%),linear-gradient(180deg,#fcdcc3 0,#fcdcc3 calc(100% - 150px),#fff 100%); padding-bottom:104px}
+.hero::after{background:repeating-radial-gradient(circle,transparent 0 56px,rgba(194,87,14,.16) 56px 57px)}
 .hero-copy{padding-bottom:52px}
-.sum-top{display:grid; grid-template-columns:minmax(0,1.22fr) minmax(0,1fr); gap:20px}
-.sum-p{border-radius:20px; padding:30px 34px 28px; display:flex; flex-direction:column; background:var(--card); border:1px solid var(--line); box-shadow:var(--shadow)}
-.sum-p.all{background:var(--ink); border-color:var(--ink); color:#fff; box-shadow:0 24px 48px -28px rgba(28,22,17,.55)}
-.sum-p h2{font:700 17px/1.2 var(--display); letter-spacing:-.01em}
+.hero-kicker{color:#a8480a} .hero h1 i{color:#8b6a52} .hero h1 span{color:#d94e06; box-shadow:inset 0 -.12em 0 #f5b78d} .hero-lede{color:#4a3628} .topbar-for{color:#8b6a52}
+.sum-top{display:grid; grid-template-columns:minmax(0,1.06fr) minmax(0,1fr); gap:20px}
+.sum-p{border-radius:22px; padding:30px 32px 32px; display:flex; flex-direction:column; background:#fff; box-shadow:0 10px 28px -22px rgba(168,72,10,.45)}
+.sum-p.now{box-shadow:0 0 0 2px var(--orange),0 26px 50px -30px rgba(168,72,10,.75)}
+.sum-p h2{font:700 17px/1.2 var(--display); letter-spacing:-.01em; display:flex; align-items:center; gap:10px; flex-wrap:wrap}
 .sum-p h2 span{font-weight:500; color:var(--muted)}
-.sum-p.all h2 span{color:#b8ab9c}
-.sum-n{display:flex; gap:clamp(24px,4.4vw,60px); margin:26px 0 30px; flex:1; align-items:flex-end}
-.sum-n dd{font:800 clamp(64px,7.2vw,96px)/.84 var(--display); letter-spacing:-.055em; font-variant-numeric:lining-nums tabular-nums}
-.sum-p.all .sum-n dd{font-size:clamp(76px,9.6vw,132px); color:var(--orange)}
+.sum-p.now h2 b{font-weight:700; background:var(--orange); color:#fff; padding:6px 12px; border-radius:999px}
+.sum-n{display:flex; gap:clamp(24px,4.4vw,60px); margin:26px 0 28px; flex:1; align-items:flex-end}
+.sum-n dd{font:800 clamp(64px,7.4vw,100px)/.84 var(--display); letter-spacing:-.055em; font-variant-numeric:lining-nums tabular-nums}
+.sum-p.now .sum-n dd{font-size:clamp(76px,9.4vw,128px); color:var(--orange)}
 .sum-n dt{margin-top:12px; font-size:16px; font-weight:600; line-height:1.25}
-.sum-p.all .sum-n dt{font-size:18px}
-.sum-s{display:grid; grid-template-columns:1fr 1fr; gap:0 24px; padding-top:18px; border-top:1px solid var(--line); font-size:14.5px; color:var(--muted)}
-.sum-p.all .sum-s{border-top-color:rgba(255,255,255,.16); color:#b8ab9c}
-.sum-s b{display:block; font-size:15.5px; font-weight:700; color:var(--ink)}
-.sum-p.all .sum-s b{color:#fff}
-.sum-p.now{background:#fcd9bf; border-color:#f6c8a6; box-shadow:none}
-.sum-p.now h2 span,.sum-p.now .sum-s{color:#7a5a41}
-.sum-p.now .sum-s{border-top-color:#eeb893}
+.sum-p.now .sum-n dt{font-size:18px}
+.sum-s{display:grid; grid-template-columns:1fr 1fr; gap:12px}
+.sum-s div{background:#fdf1e6; border-radius:14px; padding:14px 18px 16px}
+.sum-s h3{font:700 15px/1.2 var(--display); color:#a8480a}
+.sum-s p{margin-top:8px; display:flex; flex-wrap:wrap; gap:4px 16px; font-size:14.5px; color:#6b5444}
+.sum-s p b{font:800 30px/1 var(--display); letter-spacing:-.035em; color:var(--ink); margin-right:6px; font-variant-numeric:lining-nums tabular-nums}
+.sum-s p span{display:inline-flex; align-items:baseline; white-space:nowrap}
 .sum-g{display:grid; grid-template-columns:repeat(3,1fr); gap:20px; margin-top:20px}
-.sum-g > *{padding:26px 34px 28px; text-decoration:none; color:inherit; background:#f4eadc; border:1px solid #eadfce; border-radius:20px}
+.sum-g > *{padding:26px 32px 28px; text-decoration:none; color:inherit; background:#fff; border-radius:22px; box-shadow:0 10px 28px -22px rgba(168,72,10,.45)}
 .sum-g dt{font-size:15px; font-weight:600; color:#6b5f52}
 .sum-g dd{margin-top:10px; font:800 clamp(40px,4.6vw,60px)/.92 var(--display); letter-spacing:-.045em; font-variant-numeric:lining-nums tabular-nums}
 .sum-g p{margin-top:9px; font-size:14px; color:#6b5f52}
-.sum-g a{transition:background .15s,border-color .15s}
+.sum-g a{transition:box-shadow .15s}
 .sum-g a dt::after{content:"See the section"; float:right; font-weight:600; color:var(--orange-d); opacity:0; transition:opacity .15s}
-.sum-g a:hover,.sum-g a:focus-visible{background:#fff; border-color:var(--orange-line)}
+.sum-g a:hover,.sum-g a:focus-visible{box-shadow:0 0 0 2px var(--orange-line),0 10px 28px -22px rgba(168,72,10,.45)}
 .sum-g a:hover dt::after,.sum-g a:focus-visible dt::after{opacity:1}
 .sum-g a:hover dd{color:var(--orange-d)}
+.sum-d{margin-top:20px; display:grid; grid-template-columns:auto minmax(0,1fr); gap:44px; align-items:center; background:#fff; border-radius:22px; padding:26px 32px; box-shadow:0 10px 28px -22px rgba(168,72,10,.45)}
+.sum-dn{display:flex; align-items:center; gap:18px}
+.sum-dn b{font:800 clamp(56px,6vw,76px)/.86 var(--display); letter-spacing:-.05em; font-variant-numeric:lining-nums tabular-nums}
+.sum-dn span{font-size:16px; font-weight:600; line-height:1.3; max-width:15ch}
+.sum-dl p{display:flex; flex-wrap:wrap; gap:7px; align-items:center}
+.sum-dl p + p{margin-top:10px}
+.sum-dl em{font-style:normal; font-weight:700; font-size:14.5px; width:80px; color:#a8480a}
+.sum-dl i{font-style:normal; font-size:14.5px; font-weight:600; padding:6px 12px; border-radius:999px; background:#fdf1e6; color:var(--ink)}
 .chapter:first-of-type{border-top:0}
-@media (max-width:900px){.sum-top{grid-template-columns:1fr}}
-@media (max-width:720px){.hero{padding-bottom:48px} .hero-copy{padding-bottom:36px} .sum-p{padding:22px 20px 20px; border-radius:16px} .sum-n{margin:20px 0 22px; gap:22px} .sum-n dt,.sum-p.all .sum-n dt{font-size:15px}
- .sum-g{grid-template-columns:1fr; gap:12px} .sum-g > *{padding:20px; border-radius:16px} .sum-g a dt::after{display:none} .sum-g a p::after{content:"See the section"; display:block; margin-top:6px; font-weight:600; color:var(--orange-d)}}
+@media (max-width:900px){.sum-top{grid-template-columns:1fr} .sum-d{grid-template-columns:1fr; gap:20px}}
+@media (max-width:720px){.hero{padding-bottom:72px} .hero-copy{padding-bottom:36px} .sum-p,.sum-d{padding:22px 20px 20px; border-radius:18px} .sum-n{margin:20px 0 22px; gap:22px} .sum-n dt,.sum-p.now .sum-n dt{font-size:15px}
+ .sum-s p b{font-size:24px} .sum-s div{padding:12px 14px 14px} .sum-g{grid-template-columns:1fr; gap:12px} .sum-g > *{padding:20px; border-radius:18px} .sum-g a dt::after{display:none} .sum-g a p::after{content:"See the section"; display:block; margin-top:6px; font-weight:600; color:var(--orange-d)} .sum-dl em{width:100%}}
 /* ---------- additions for the two-brand report ---------- */
 .hero h1{font-size:clamp(46px,7.6vw,112px)}
 .hero-stats div:nth-child(2) dd{color:var(--orange)}
@@ -450,22 +459,24 @@ section .crows a{grid-template-columns:34px minmax(0,1fr) minmax(0,1fr) auto; ga
   <div class="hero-copy">
     <p class="hero-kicker">Cycle 04, Reddit report</p>
     <h1>Aesthetx <i>&amp;</i> Consona<br><i>on</i> <span>Reddit</span></h1>
-    <p class="hero-lede">Everything we have published on Reddit for the two clinics since June, what went up this cycle, and where that work now shows on Google. Aesthetx comes first, then Consona.</p>
+    <p class="hero-lede">What we published on Reddit for the two clinics this cycle, the running total since June, and where that work now shows on Google. Aesthetx comes first, then Consona.</p>
   </div>
   <div class="sum">
   <div class="sum-top">
+    <section class="sum-p now" aria-labelledby="sum-now"><h2 id="sum-now"><b>This cycle</b> <span>28 Oct to 27 Nov</span></h2>
+      <dl class="sum-n"><div><dd>17</dd><dt>Reddit posts published</dt></div><div><dd>29</dd><dt>comments published</dt></div></dl>
+      <div class="sum-s"><div><h3>Aesthetx</h3><p><span><b>9</b>posts</span><span><b>20</b>comments</span></p></div><div><h3>Consona</h3><p><span><b>8</b>posts</span><span><b>9</b>comments</span></p></div></div></section>
     <section class="sum-p all" aria-labelledby="sum-all"><h2 id="sum-all">Since June <span>all cycles</span></h2>
       <dl class="sum-n"><div><dd>53</dd><dt>Reddit posts published</dt></div><div><dd>122</dd><dt>comments published</dt></div></dl>
-      <p class="sum-s"><span><b>Aesthetx</b>31 posts, 74 comments</span><span><b>Consona</b>22 posts, 48 comments</span></p></section>
-    <section class="sum-p now" aria-labelledby="sum-now"><h2 id="sum-now">This cycle <span>28 Oct to 27 Nov</span></h2>
-      <dl class="sum-n"><div><dd>17</dd><dt>Reddit posts published</dt></div><div><dd>29</dd><dt>comments published</dt></div></dl>
-      <p class="sum-s"><span><b>Aesthetx</b>9 posts, 20 comments</span><span><b>Consona</b>8 posts, 9 comments</span></p></section>
+      <div class="sum-s"><div><h3>Aesthetx</h3><p><span><b>31</b>posts</span><span><b>74</b>comments</span></p></div><div><h3>Consona</h3><p><span><b>22</b>posts</span><span><b>48</b>comments</span></p></div></div></section>
   </div>
   <dl class="sum-g">
     <a href="#aesthetx"><dt>Aesthetx on page one of Google</dt><dd>327</dd><p>searches, up from 147 last cycle</p></a>
     <a href="#consona"><dt>Consona on page one of Google</dt><dd>202</dd><p>searches, up from 180 last cycle</p></a>
     <div><dt>First in their section</dt><dd>185</dd><p>searches where our post is the top result</p></div>
   </dl>
+  <div class="sum-d"><div class="sum-dn"><b>13</b><span>doctors and providers named in our comments</span></div>
+    <div class="sum-dl"><p><em>Aesthetx</em><i>Dr. Shirley Liu</i><i>Dr. Jennifer Cheesborough</i><i>Dr. Bao Tran</i><i>Dr. Jane Weston</i><i>Dr. Amelia Hausauer</i><i>Dr. Zeidler</i><i>Mariana Forni</i><i>Andrea Frederick</i><i>Natalie Voignier</i><i>Lara Reyes</i><i>Kristin Rogers</i></p><p><em>Consona</em><i>Dr. Lucas Boehm</i><i>Kim Bollmeier</i></p></div></div>
 </div>
 </header>
 <nav class="nav" data-b="aesthetx" aria-label="Sections"><div class="nav-in"><a class="nav-m" href="#top" aria-label="Back to top"><img src="m81-logo.png" alt=""></a><div class="nav-sw"><a href="#aesthetx" data-b="aesthetx">Aesthetx</a><a href="#consona" data-b="consona">Consona</a></div><div class="nav-sub" data-for="aesthetx"><a href="#aesthetx">Overview</a><a href="#aesthetx-keywords">Keywords</a><a href="#aesthetx-threads">Threads</a><a href="#aesthetx-competitors">Competitor posts</a><a href="#aesthetx-earlier">Earlier threads</a><a href="#aesthetx-comments">Comments</a></div><div class="nav-sub" data-for="consona"><a href="#consona">Overview</a><a href="#consona-keywords">Keywords</a><a href="#consona-threads">Threads</a><a href="#consona-earlier">Earlier threads</a><a href="#consona-comments">Comments</a></div></div></nav>
