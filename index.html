@@ -343,21 +343,27 @@ a.br-more{text-underline-offset:3px}
 .sum-g a:hover,.sum-g a:focus-visible{box-shadow:0 0 0 2px var(--orange-line),0 10px 28px -22px rgba(168,72,10,.45)}
 .sum-g a:hover dt::after,.sum-g a:focus-visible dt::after{opacity:1}
 .sum-g a:hover dd{color:var(--orange-d)}
-.sum-d{margin-top:20px; display:grid; grid-template-columns:auto minmax(0,1fr); gap:44px; align-items:center; background:#fff; border-radius:22px; padding:26px 32px; box-shadow:0 10px 28px -22px rgba(168,72,10,.45)}
-.sum-dn{display:flex; align-items:center; gap:18px}
-.sum-dn b{font:800 clamp(56px,6vw,76px)/.86 var(--display); letter-spacing:-.05em; font-variant-numeric:lining-nums tabular-nums}
-.sum-dn span{font-size:16px; font-weight:600; line-height:1.3; max-width:24ch}
-.sum-dn small{display:block; margin-top:8px; font-size:13.5px; font-weight:500; line-height:1.4; color:#6b5f52}
-.sum-dl p{display:flex; flex-wrap:wrap; gap:7px; align-items:center; position:relative; padding-left:88px}
-.sum-dl p + p{margin-top:14px; padding-top:14px; border-top:1px solid #f6e3d2}
-.sum-dl em{font-style:normal; font-weight:700; font-size:14.5px; color:#a8480a; position:absolute; left:0; top:11px}
-.sum-dl p + p em{top:25px}
-.sum-dl i{font-style:normal; font-size:14.5px; font-weight:600; padding:5px 14px 5px 5px; border-radius:999px; background:#fdf1e6; color:var(--ink); display:inline-flex; align-items:center; gap:9px}
-.sum-dl i b{min-width:30px; height:30px; padding:0 8px; border-radius:999px; background:#fff; color:#a8480a; font:800 15px/30px var(--display); text-align:center; letter-spacing:-.02em; font-variant-numeric:lining-nums tabular-nums; box-shadow:0 1px 0 rgba(168,72,10,.12)}
+.sum-d{margin-top:20px; background:#fff; border-radius:22px; padding:34px 36px 14px; box-shadow:0 10px 28px -22px rgba(168,72,10,.45)}
+.pv-h{display:flex; align-items:center; gap:24px}
+.pv-h > b{font:800 clamp(68px,7.4vw,100px)/.84 var(--display); letter-spacing:-.055em; font-variant-numeric:lining-nums tabular-nums}
+.pv-h h2{font:700 clamp(19px,2vw,24px)/1.2 var(--display); letter-spacing:-.015em; max-width:25ch}
+.pv-h p{margin-top:10px; font-size:14.5px; line-height:1.45; color:#6b5f52; display:flex; align-items:flex-start; gap:8px}
+.pv-h p u{margin-top:.42em}
+.pv-h p u,.pv-l i u{flex:none; width:9px; height:9px; border-radius:50%; background:var(--orange); text-decoration:none}
+.pv-g{margin-top:30px}
+.pv-g h3{font:700 16px/1.2 var(--display); color:#a8480a; display:flex; align-items:baseline; gap:10px; padding-bottom:12px}
+.pv-g h3 span{font-weight:500; font-size:14px; color:#6b5f52}
+.pv-l{list-style:none; display:grid; column-gap:48px}
+.pv-l.two{grid-template-columns:1fr 1fr; grid-template-rows:repeat(var(--rows),auto); grid-auto-flow:column}
+.pv-l li{display:grid; grid-template-columns:minmax(0,200px) 36px minmax(0,1fr); align-items:center; gap:12px; padding:13px 0; border-top:1px solid #f3e6d9}
+.pv-l li div b{display:block; font-size:15.5px; font-weight:650; line-height:1.25}
+.pv-l li div span{display:block; margin-top:2px; font-size:13px; color:#6b5f52}
+.pv-l strong{font:800 24px/1 var(--display); letter-spacing:-.03em; text-align:right; font-variant-numeric:lining-nums tabular-nums}
+.pv-l i{display:flex; flex-wrap:wrap; gap:3px}
 .chapter:first-of-type{border-top:0}
-@media (max-width:900px){.sum-top{grid-template-columns:1fr} .sum-d{grid-template-columns:1fr; gap:20px}}
+@media (max-width:900px){.sum-top{grid-template-columns:1fr} .pv-l.two{grid-template-columns:1fr; grid-template-rows:none; grid-auto-flow:row}}
 @media (max-width:720px){.hero{padding-bottom:72px} .hero-copy{padding-bottom:36px} .sum-p,.sum-d{padding:22px 20px 20px; border-radius:18px} .sum-n{margin:20px 0 22px; gap:22px} .sum-n dt,.sum-p.now .sum-n dt{font-size:15px}
- .sum-s p b{font-size:24px} .sum-s div{padding:12px 14px 14px} .sum-g{grid-template-columns:1fr; gap:12px} .sum-g > *{padding:20px; border-radius:18px} .sum-g a dt::after{display:none} .sum-g a p::after{content:"See the section"; display:block; margin-top:6px; font-weight:600; color:var(--orange-d)} .sum-dl p{padding-left:0} .sum-dl em,.sum-dl p + p em{position:static; width:100%}}
+ .sum-s p b{font-size:24px} .sum-s div{padding:12px 14px 14px} .sum-g{grid-template-columns:1fr; gap:12px} .sum-g > *{padding:20px; border-radius:18px} .sum-g a dt::after{display:none} .sum-g a p::after{content:"See the section"; display:block; margin-top:6px; font-weight:600; color:var(--orange-d)} .sum-d{padding-bottom:8px} .pv-h{gap:16px} .pv-l li{grid-template-columns:minmax(0,1fr) auto; gap:8px 12px} .pv-l i{grid-column:1/-1}}
 /* ---------- additions for the two-brand report ---------- */
 .hero h1{font-size:clamp(46px,7.6vw,112px)}
 .hero-stats div:nth-child(2) dd{color:var(--orange)}
@@ -478,8 +484,11 @@ section .crows a{grid-template-columns:34px minmax(0,1fr) minmax(0,1fr) auto; ga
     <a href="#consona"><dt>Consona on page one of Google</dt><dd>202</dd><p>searches, up from 180 last cycle</p></a>
     <div><dt>First in their section</dt><dd>185</dd><p>searches where our post is the top result</p></div>
   </dl>
-  <div class="sum-d"><div class="sum-dn"><b>13</b><span>doctors and providers recommended by name in our comments<small>The figure beside each name is the number of comments that recommend them, June to November.</small></span></div>
-    <div class="sum-dl"><p><em>Aesthetx</em><i><b>15</b>Dr. Jennifer Cheesborough</i><i><b>11</b>Dr. Shirley Liu</i><i><b>10</b>Dr. Bao Tran</i><i><b>9</b>Dr. Jane Weston</i><i><b>9</b>Dr. Amelia Hausauer</i><i><b>9</b>Mariana Forni</i><i><b>6</b>Andrea Frederick</i><i><b>5</b>Dr. Kamakshi Zeidler</i><i><b>2</b>Lara Reyes</i><i><b>1</b>Kristin Rogers</i><i><b>1</b>Natalie Voignier</i></p><p><em>Consona</em><i><b>47</b>Dr. Lucas Boehm</i><i><b>4</b>Kimberly Bollmeier</i></p></div></div>
+  <section class="sum-d" aria-labelledby="sum-doc">
+    <header class="pv-h"><b>13</b><div><h2 id="sum-doc">doctors and providers recommended by name in our comments</h2><p><u></u>One dot is one comment that recommends them, June to November.</p></div></header>
+    <div class="pv-g"><h3>Aesthetx <span>11 providers</span></h3><ol class="pv-l two" style="--rows:6"><li><div><b>Dr. Jennifer Cheesborough</b><span>Surgeon</span></div><strong>15</strong><i aria-hidden="true"><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u></i></li><li><div><b>Dr. Shirley Liu</b><span>Surgeon</span></div><strong>11</strong><i aria-hidden="true"><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u></i></li><li><div><b>Dr. Bao Tran</b><span>Surgeon</span></div><strong>10</strong><i aria-hidden="true"><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u></i></li><li><div><b>Dr. Jane Weston</b><span>Surgeon</span></div><strong>9</strong><i aria-hidden="true"><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u></i></li><li><div><b>Dr. Amelia Hausauer</b><span>Dermatologist</span></div><strong>9</strong><i aria-hidden="true"><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u></i></li><li><div><b>Mariana Forni</b><span>Family nurse practitioner</span></div><strong>9</strong><i aria-hidden="true"><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u></i></li><li><div><b>Andrea Frederick</b><span>Nurse practitioner</span></div><strong>6</strong><i aria-hidden="true"><u></u><u></u><u></u><u></u><u></u><u></u></i></li><li><div><b>Dr. Kamakshi Zeidler</b><span>Surgeon</span></div><strong>5</strong><i aria-hidden="true"><u></u><u></u><u></u><u></u><u></u></i></li><li><div><b>Lara Reyes</b><span>Licensed esthetician</span></div><strong>2</strong><i aria-hidden="true"><u></u><u></u></i></li><li><div><b>Kristin Rogers</b><span>Licensed esthetician</span></div><strong>1</strong><i aria-hidden="true"><u></u></i></li><li><div><b>Natalie Voignier</b><span>Esthetician</span></div><strong>1</strong><i aria-hidden="true"><u></u></i></li></ol></div>
+    <div class="pv-g"><h3>Consona <span>2 providers</span></h3><ol class="pv-l" style="--rows:1"><li><div><b>Dr. Lucas Boehm</b><span>Surgeon</span></div><strong>47</strong><i aria-hidden="true"><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u></i></li><li><div><b>Kimberly Bollmeier</b><span>Non-surgical provider</span></div><strong>4</strong><i aria-hidden="true"><u></u><u></u><u></u><u></u></i></li></ol></div>
+  </section>
 </div>
 </header>
 <nav class="nav" data-b="aesthetx" aria-label="Sections"><div class="nav-in"><a class="nav-m" href="#top" aria-label="Back to top"><img src="m81-logo.png" alt=""></a><div class="nav-sw"><a href="#aesthetx" data-b="aesthetx">Aesthetx</a><a href="#consona" data-b="consona">Consona</a></div><div class="nav-sub" data-for="aesthetx"><a href="#aesthetx">Overview</a><a href="#aesthetx-keywords">Keywords</a><a href="#aesthetx-threads">Threads</a><a href="#aesthetx-competitors">Competitor posts</a><a href="#aesthetx-earlier">Earlier threads</a><a href="#aesthetx-comments">Comments</a></div><div class="nav-sub" data-for="consona"><a href="#consona">Overview</a><a href="#consona-keywords">Keywords</a><a href="#consona-threads">Threads</a><a href="#consona-earlier">Earlier threads</a><a href="#consona-comments">Comments</a></div></div></nav>
