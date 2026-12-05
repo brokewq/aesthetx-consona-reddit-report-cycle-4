@@ -311,6 +311,50 @@ a.br-more{text-underline-offset:3px}
 }
 @media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto} *{transition:none !important} }
 
+/* ---------- opening section: all work to date ---------- */
+.hero-copy{padding-bottom:56px}
+.work{background:var(--paper); padding:0 32px 88px}
+.work .wrap{max-width:1160px; margin:0 auto; padding:0}
+.wk-tot{display:grid; grid-template-columns:1fr 1fr; background:var(--card); border:1px solid var(--line); border-radius:18px; box-shadow:var(--shadow)}
+.wk-tot div{padding:34px 36px 36px; display:grid; grid-template-columns:auto 1fr; column-gap:22px; align-items:end}
+.wk-tot div+div{border-left:1px solid var(--line)}
+.wk-tot dd{grid-row:1/3; font:800 clamp(64px,8vw,104px)/.86 var(--display); letter-spacing:-.05em; color:var(--orange); font-variant-numeric:lining-nums tabular-nums}
+.wk-tot dt{font:700 19px/1.25 var(--display); letter-spacing:-.01em; align-self:end}
+.wk-tot p{font-size:15px; color:var(--muted); margin-top:6px; align-self:start}
+.wk-tot p b{color:var(--ink); font-weight:700}
+.wk-g{display:grid; grid-template-columns:1fr 1fr; gap:20px; margin-top:20px}
+.wk{background:var(--card); border:1px solid var(--line); border-radius:18px; box-shadow:var(--shadow); padding:32px 36px 28px; display:flex; flex-direction:column}
+.wk header h3{font:800 34px/1 var(--display); letter-spacing:-.035em}
+.wk header p{margin-top:8px; font-size:15px; color:var(--muted)}
+.wk table{width:100%; border-collapse:collapse; margin-top:22px; font-variant-numeric:lining-nums tabular-nums}
+.wk thead th{font-size:13px; font-weight:600; color:var(--muted); text-align:right; padding:0 12px 10px; border-bottom:1px solid var(--line)}
+.wk thead th:first-child{text-align:left}
+.wk tbody th,.wk tfoot th{text-align:left; font-size:16px; font-weight:700; padding:13px 12px}
+.wk tbody th small{display:block; margin-top:2px; font-size:13px; font-weight:500; color:var(--muted)}
+.wk tbody th i{font-style:normal; display:inline-block; white-space:nowrap; margin-left:10px; padding:3px 8px; border-radius:999px; background:var(--orange); color:#fff; font-size:11.5px; font-weight:700; vertical-align:2px}
+.wk td{text-align:right; padding:13px 12px; font:800 22px/1 var(--display); letter-spacing:-.02em; width:22%}
+.wk tbody tr+tr th,.wk tbody tr+tr td{border-top:1px solid var(--line)}
+.wk tbody tr.now th,.wk tbody tr.now td{background:var(--orange-soft); border-top-color:transparent}
+.wk tbody tr.now th{border-radius:10px 0 0 10px} .wk tbody tr.now td:last-child{border-radius:0 10px 10px 0}
+.wk tbody tr.now td{color:var(--orange-d)}
+.wk tfoot th,.wk tfoot td{padding-top:16px; color:var(--ink)}
+.wk tfoot td{font-size:26px}
+.wk h4{margin-top:26px; padding-top:22px; border-top:1px solid var(--line); font:700 15px/1.2 var(--display); color:var(--orange-d)}
+.wk-l{list-style:none; margin:10px -10px 0; padding:0; flex:1}
+.wk-l a{display:grid; grid-template-columns:128px minmax(0,1fr); gap:12px; align-items:baseline; padding:8px 10px; border-radius:8px; text-decoration:none; color:var(--ink)}
+.wk-l small{font-size:13px; color:var(--muted); white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.wk-l span{font-size:15.5px; font-weight:600; line-height:1.35}
+.wk-l a:hover{background:var(--p-hover)} .wk-l a:hover span{color:var(--orange-d)}
+.wk-go{margin-top:20px; display:flex; justify-content:space-between; align-items:center; gap:14px; padding:14px 18px; border-radius:12px; background:var(--ink); color:#fff; text-decoration:none; font-weight:700; font-size:15.5px; transition:background .15s}
+.wk-go b{font-weight:500; font-size:14px; opacity:.75}
+.wk-go::after{content:"\2193"; order:3; font-weight:400}
+.wk-go b{margin-left:auto}
+.wk-go:hover{background:var(--orange-d)}
+.wk a:focus-visible{outline:2px solid var(--orange); outline-offset:2px}
+@media (max-width:900px){.wk-g{grid-template-columns:1fr}}
+@media (max-width:720px){.work{padding:0 18px 56px} .wk-tot{grid-template-columns:1fr} .wk-tot div{padding:22px 20px} .wk-tot div+div{border-left:0; border-top:1px solid var(--line)}
+ .wk{padding:24px 20px 20px} .wk-l a{grid-template-columns:1fr; gap:2px} .wk-go b{display:none}}
+
 /* ---------- additions for the two-brand report ---------- */
 .hero h1{font-size:clamp(46px,7.6vw,112px)}
 .hero-stats div:nth-child(2) dd{color:var(--orange)}
@@ -415,15 +459,32 @@ section .crows a{grid-template-columns:34px minmax(0,1fr) minmax(0,1fr) auto; ga
   <div class="hero-copy">
     <p class="hero-kicker">Cycle 04, Reddit report</p>
     <h1>Aesthetx <i>&amp;</i> Consona<br><i>on</i> <span>Reddit</span></h1>
-    <p class="hero-lede">This is where the Reddit work stands after four cycles for Aesthetx and three for Consona. For each clinic you get the Google searches where a thread we published is on page one, the threads themselves, and the comments that name your providers. Aesthetx comes first, then Consona.</p>
+    <p class="hero-lede">Everything we have published on Reddit for the two clinics since June: 53 threads and 122 comments, 17 and 29 of them in this cycle. The count by cycle is below, then each clinic's section shows what that work ranks for on Google.</p>
   </div>
-  <dl class="hero-stats">
-    <div><dt>Aesthetx on page one</dt><dd>327</dd><p>searches, up from 147 last cycle</p></div>
-    <div><dt>Consona on page one</dt><dd>202</dd><p>searches, up from 180 last cycle</p></div>
-    <div><dt>First in their section</dt><dd>185</dd><p>searches where our thread is the top result</p></div>
-    <div><dt>Published since June</dt><dd>53</dd><p>threads, plus 122 branded comments</p></div>
-  </dl>
 </header>
+<section class="work" id="work"><div class="wrap">
+  <dl class="wk-tot">
+    <div><dd>53</dd><dt>threads published since June</dt><p><b>17</b> in this cycle</p></div>
+    <div><dd>122</dd><dt>comments posted since June</dt><p><b>29</b> in this cycle</p></div>
+  </dl>
+  <div class="wk-g"><article class="wk">
+  <header><h3>Aesthetx</h3><p>San Francisco Bay Area. On Reddit since June, 4 cycles.</p></header>
+  <table><thead><tr><th scope="col">Cycle</th><th scope="col">Threads</th><th scope="col">Comments</th></tr></thead>
+  <tbody><tr class=""><th scope="row">Cycle 01<small>13 Jun to 1 Aug</small></th><td>5</td><td>14</td></tr><tr class=""><th scope="row">Cycle 02<small>11 Aug to 22 Sep</small></th><td>7</td><td>21</td></tr><tr class=""><th scope="row">Cycle 03<small>25 Sep to 25 Oct</small></th><td>10</td><td>19</td></tr><tr class="now"><th scope="row">Cycle 04<i>This cycle</i><small>28 Oct to 27 Nov</small></th><td>9</td><td>20</td></tr></tbody>
+  <tfoot><tr><th scope="row">All cycles</th><td>31</td><td>74</td></tr></tfoot></table>
+  <h4>The 9 threads from this cycle</h4>
+  <ol class="wk-l"><li><a href="#1y5teyh"><small>r/PlasticSurgery</small><span>Getting a breast lift in SF, Bay Area ladies who was your surgeon?</span></a></li><li><a href="#1y5erbl"><small>r/Reduction</small><span>Breast reduction surgeon recs in San Francisco or Bay Area?</span></a></li><li><a href="#1y4x1ks"><small>r/SFbitcheswithtaste</small><span>PSA for anyone going to SkinSpirit in Mill Creek</span></a></li><li><a href="#1y0srlp"><small>r/PlasticSurgery</small><span>Best breast implants in San Francisco? SF Bay Area</span></a></li><li><a href="#1xzrkyf"><small>r/PlasticSurgery</small><span>Best mommy makeover in San Francisco Bay Area?</span></a></li><li><a href="#1xyjy0u"><small>r/tummytucksurgery</small><span>Best tummy tuck surgeon in San Francisco Bay Area? Any Recs</span></a></li><li><a href="#1xx2fhy"><small>r/PlasticSurgery</small><span>Best neck lift surgeon in San Francisco Bay Area?</span></a></li><li><a href="#1xwlts4"><small>r/AskSF</small><span>Weight loss clinic in San Francisco for Ozempic or GLP-1 that sees you in person?</span></a></li><li><a href="#1xhxhqh"><small>r/bayarea</small><span>Weird experience at a med spa, curious if you guys have also experienced similar</span></a></li></ol>
+  <a class="wk-go" href="#aesthetx">Go to the Aesthetx section<b>327 searches on page one</b></a>
+</article><article class="wk">
+  <header><h3>Consona</h3><p>Milwaukee, Wisconsin. On Reddit since August, 3 cycles.</p></header>
+  <table><thead><tr><th scope="col">Cycle</th><th scope="col">Threads</th><th scope="col">Comments</th></tr></thead>
+  <tbody><tr class=""><th scope="row">Cycle 01<small>11 Aug to 22 Sep</small></th><td>7</td><td>22</td></tr><tr class=""><th scope="row">Cycle 02<small>25 Sep to 25 Oct</small></th><td>7</td><td>17</td></tr><tr class="now"><th scope="row">Cycle 03<i>This cycle</i><small>28 Oct to 27 Nov</small></th><td>8</td><td>9</td></tr></tbody>
+  <tfoot><tr><th scope="row">All cycles</th><td>22</td><td>48</td></tr></tfoot></table>
+  <h4>The 8 threads from this cycle</h4>
+  <ol class="wk-l"><li><a href="#1y5p5h9"><small>r/PlasticSurgery</small><span>Looking for the best plastic surgeon in Wisconsin, any recommendations?</span></a></li><li><a href="#1y4y0rw"><small>r/Waukesha</small><span>Where do you ladies get filler done in Milwaukee?</span></a></li><li><a href="#1y0q1se"><small>r/milwaukee</small><span>Botox recommendations in Milwaukee?</span></a></li><li><a href="#1xypbrz"><small>r/Reduction</small><span>Anyone had their breast reduction surgery in Wisconsin? Would love to hear your experiences</span></a></li><li><a href="#1xx812n"><small>r/PlasticSurgery</small><span>Breast augmentation in Milwaukee?</span></a></li><li><a href="#1xwon7p"><small>r/tummytucksurgery</small><span>Best Tummy tuck surgeon in Milwaukee?</span></a></li><li><a href="#1xvf9zl"><small>r/PlasticSurgery</small><span>Best rhinoplasty surgeon in Wisconsin? Milwaukee area, who did yours?</span></a></li><li><a href="#1xui509"><small>r/PlasticSurgery</small><span>Best facelift surgeon in Milwaukee?</span></a></li></ol>
+  <a class="wk-go" href="#consona">Go to the Consona section<b>202 searches on page one</b></a>
+</article></div>
+</div></section>
 <nav class="nav" data-b="aesthetx" aria-label="Sections"><div class="nav-in"><a class="nav-m" href="#top" aria-label="Back to top"><img src="m81-logo.png" alt=""></a><div class="nav-sw"><a href="#aesthetx" data-b="aesthetx">Aesthetx</a><a href="#consona" data-b="consona">Consona</a></div><div class="nav-sub" data-for="aesthetx"><a href="#aesthetx">Overview</a><a href="#aesthetx-keywords">Keywords</a><a href="#aesthetx-threads">Threads</a><a href="#aesthetx-competitors">Competitor posts</a><a href="#aesthetx-earlier">Earlier threads</a><a href="#aesthetx-comments">Comments</a></div><div class="nav-sub" data-for="consona"><a href="#consona">Overview</a><a href="#consona-keywords">Keywords</a><a href="#consona-threads">Threads</a><a href="#consona-earlier">Earlier threads</a><a href="#consona-comments">Comments</a></div></div></nav>
 
 <section class="chapter" id="aesthetx"><div class="wrap">
